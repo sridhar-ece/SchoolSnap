@@ -1,0 +1,226 @@
+.upload-page-container {
+  background-color: var(--bg-light);
+  min-height: calc(100vh - 120px);
+  padding: 50px 20px;
+}
+
+.upload-content-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.upload-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.upload-header-row h1 {
+  font-size: 2.2rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.upload-header-row p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+}
+
+.upload-status-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: white;
+  border: 1px solid var(--border);
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-main);
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+}
+
+.upload-status-tag svg {
+  color: var(--primary);
+}
+
+/* Form Card */
+.upload-form-card {
+  background: white;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 45px 40px;
+  box-shadow: var(--shadow-md);
+  animation: slideUp 0.4s ease-out;
+}
+
+.input-icon-group {
+  position: relative;
+  width: 100%;
+}
+
+.input-left-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+  pointer-events: none;
+}
+
+.input-icon-group input {
+  padding-left: 50px !important;
+}
+
+/* Dropzone styling */
+.dropzone-container {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-md);
+  padding: 50px 30px;
+  text-align: center;
+  cursor: pointer;
+  background-color: var(--bg-light);
+  transition: var(--transition);
+  margin-bottom: 30px;
+}
+
+.dropzone-container:hover {
+  border-color: var(--primary);
+  background-color: var(--primary-light);
+}
+
+.dropzone-container.dragover {
+  border-color: var(--primary);
+  background-color: var(--primary-light);
+  box-shadow: 0 0 0 4px var(--primary-glow);
+}
+
+.dropzone-container.has-files {
+  border-color: hsl(140, 70%, 40%);
+  background-color: hsl(140, 60%, 98%);
+}
+
+.dropzone-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.upload-cloud-icon {
+  color: var(--text-muted);
+  transition: var(--transition);
+}
+
+.dropzone-container:hover .upload-cloud-icon {
+  color: var(--primary);
+  transform: translateY(-4px);
+}
+
+.dropzone-container.has-files .upload-cloud-icon {
+  color: hsl(140, 70%, 40%);
+}
+
+.dropzone-empty-state h4,
+.dropzone-files-state h4 {
+  font-size: 1.1rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.dropzone-empty-state p,
+.dropzone-files-state p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Selected File List Preview */
+.file-list-preview-section {
+  background-color: var(--bg-light);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  margin-bottom: 30px;
+}
+
+.file-list-preview-section h4 {
+  font-size: 1rem;
+  color: var(--text-main);
+  margin-bottom: 15px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+}
+
+.file-preview-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.file-preview-list li {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  color: var(--text-main);
+  background: white;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.file-item-icon {
+  margin-right: 10px;
+}
+
+.file-item-name {
+  font-weight: 600;
+  flex-grow: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-item-size {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin-left: 10px;
+}
+
+.upload-actions {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px solid var(--border);
+  padding-top: 25px;
+}
+
+.upload-submit-btn {
+  padding: 14px 35px;
+}
+
+@media (max-width: 768px) {
+  .upload-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .upload-form-card {
+    padding: 30px 20px;
+  }
+
+  .upload-actions {
+    justify-content: center;
+  }
+
+  .upload-submit-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

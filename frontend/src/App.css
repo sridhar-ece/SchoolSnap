@@ -1,0 +1,60 @@
+/* Page Layout Wrapper */
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Premium Alert Message Boxes */
+.error-message {
+  background-color: hsl(350, 100%, 97%);
+  color: hsl(350, 70%, 40%);
+  border: 1px solid hsl(350, 80%, 90%);
+  padding: 14px 20px;
+  border-radius: var(--radius-md);
+  margin-bottom: 24px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.error-message::before {
+  content: "⚠️";
+  font-size: 1.1rem;
+}
+
+.success-message {
+  background-color: hsl(140, 60%, 97%);
+  color: hsl(140, 70%, 25%);
+  border: 1px solid hsl(140, 60%, 88%);
+  padding: 14px 20px;
+  border-radius: var(--radius-md);
+  margin-bottom: 24px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.success-message::before {
+  content: "✨";
+  font-size: 1.1rem;
+}
+
+/* Custom visual labels/form layout helpers */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.form-label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-main);
+}
